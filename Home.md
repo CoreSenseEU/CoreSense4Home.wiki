@@ -6,7 +6,8 @@
 |[Sennheiser MKE 400](https://www.amazon.es/Sennheiser-MKE-400-Micr%C3%B3fono-direccional/dp/B0015CM64U) | p |
 |[Zoom Am7 Microphone](https://www.amazon.es/Zoom-Micr%C3%B3fono-est%C3%A9reo-dispositivos-Android/dp/B08TWZ2WJP)| p|
 |[Rode videomic](https://rode.com/es/microphones/on-camera/videomic) | p |
-|[Sony ECM-SP10](https://www.ebay.es/itm/404519606868) | 
+|[Sony ECM-SP10](https://www.ebay.es/itm/404519606868) | p|
+|[Shure MV5](https://www.shure.com/es-ES/productos/microfonos/mv5?variant=MV5-B-DIG) | p |
 
 ## Nodes available from 2023
 | Node Name 2023 | Closest Node in 2024 |
