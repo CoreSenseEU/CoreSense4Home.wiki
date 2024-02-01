@@ -3,6 +3,7 @@
 | --- | --- | 
 |[hyperx quadcast s](https://row.hyperx.com/products/hyperx-quadcast-s-usb-microphone?variant=40910061043917 ) | p |
 |[ReSpeaker Mic Array v2.0](https://wiki.seeedstudio.com/ReSpeaker_Mic_Array_v2.0) | p |
+|[Sennheiser MKE 400](https://www.amazon.es/Sennheiser-MKE-400-Micr%C3%B3fono-direccional/dp/B0015CM64U) | p |
 
 ## Nodes available from 2023
 | Node Name 2023 | Closest Node in 2024 |
