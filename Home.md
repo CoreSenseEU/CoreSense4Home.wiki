@@ -1,9 +1,10 @@
 ## Hardware upgrade options
 | Microphone| Speaker |
 | --- | --- | 
-|[hyperx quadcast s](https://row.hyperx.com/products/hyperx-quadcast-s-usb-microphone?variant=40910061043917 ) | p |
+|[hyperx quadcast s](https://row.hyperx.com/products/hyperx-quadcast-s-usb-microphone?variant=40910061043917 ) | [Bose soundlink mini II](https://www.amazon.es/Bose-SoundLink-Mini-II-Bluetooth/dp/B00XJB3R66) |
 |[ReSpeaker Mic Array v2.0](https://wiki.seeedstudio.com/ReSpeaker_Mic_Array_v2.0) | p |
 |[Sennheiser MKE 400](https://www.amazon.es/Sennheiser-MKE-400-Micr%C3%B3fono-direccional/dp/B0015CM64U) | p |
+|[Zoom Am7 Microphone](https://www.amazon.es/Zoom-Micr%C3%B3fono-est%C3%A9reo-dispositivos-Android/dp/B08TWZ2WJP)| p|
 
 ## Nodes available from 2023
 | Node Name 2023 | Closest Node in 2024 |
