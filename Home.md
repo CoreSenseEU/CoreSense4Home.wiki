@@ -128,7 +128,8 @@
 | DetermineObjectPosition(nearest) | Robot looking at the shelf | Place found  |
 | PlaceObject(to_place) | Place found | Nearest is in the shelf  | 
 
-## Description, Type and Ports of Behavior Nodes
+## Behavior Nodes
+### Description, Type and Ports of Behavior Nodes
 | Name            | Type of Node | Description                                           | Ports (I: Input / O: Output)   |
 |:---------------:|:------------:|:-----------------------------------------------------:|:------------------------------:|
 | PickObject      | Action       | Picks an object of a given position                   | I: tf_frame                    |
@@ -157,7 +158,7 @@
 | FindCorrectPlace| Action       | Determine a position of the object                    | I: tf_frame, entity<br>O: frame_to_put |
 | StoreDetection  | Action       | Store the detection (picture) and relates to an id    | I: entity, id                  |
 
-## Taxonomy of Behavior Nodes and Subsystems associated
+### Taxonomy of Behavior Nodes and Subsystems associated
 | Name               | Category         | Subsystem    |
 |:------------------:|:----------------:|:------------:|
 | PickObject         | Arm - Grasping   | Manipulation |
@@ -186,7 +187,7 @@
 | FindCorrectPlace   | Perception       | Perception   |
 | StoreDetection     | Perception       | Perception   |
 
-## Nodes used in the different tasks
+### Nodes used in the different tasks
 | Name              | CarryMyLuggage | Receptionist | ServeBreakfast | StoreGroceries |
 |:-----------------:|:--------------:|:------------:|:--------------:|:--------------:|
 | PickObject        | No             | No           | Yes            | Yes            |
