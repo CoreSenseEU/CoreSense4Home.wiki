@@ -128,6 +128,35 @@
 | DetermineObjectPosition(nearest) | Robot looking at the shelf | Place found  |
 | PlaceObject(to_place) | Place found | Nearest is in the shelf  | 
 
+## Description, Type and Ports of Behavior Nodes
+| Name            | Type of Node | Description                                           | Ports (I: Input / O: Output)   |
+|:---------------:|:------------:|:-----------------------------------------------------:|:------------------------------:|
+| PickObject      | Action       | Picks an object of a given position                   | I: tf_frame                    |
+| ReleaseObject   | Action       | Place an object to an empty place and return the...   | None                           |
+| PlaceObject     | Action       | Place an object to an empty place and return the...   | I: position<br>O: left position |
+| PourObjectToObject2 | Action       | Pour one object into another                          | I: position_obj2               |
+| MoveArmTo       | Action       | Moves the arm to a position                           | I: tf_frame, tolerance         |
+| SetWayPoints    | Action       | Set the initial waypoints                             | None                           |
+| InitReceptionist| Action       | Set the initial parameters, such as host name         | None                           |
+| InitBreakfast   | Action       | Set initial parameters                                | None                           |
+| InitGroceries   | Action       | Set initial parameters                                | None                           |
+| Speak           | Action       | Speaks a certain text                                 | I: say text                    |
+| DialogConfirmation | Action       | Confirms a prompt                                     | I: prompt<br>O: intention      |
+| AskForSomething | Action       | The robot asks for information                        | I: intention<br>O: intention_value |
+| MoveArmToPredefined | Action       | Moves the arm to a position predefined                | None                           |
+| GoBack          | Action       | Increase linear velocity backward                     | I: velocity                    |
+| Spin            | Action       | Moves within an area                                  | I: velocity                    |
+| LookAt          | Action       | The robot stare to a frame                            | I: tf_frame                    |
+| MoveTo          | Action       | Moves to a frame with a margin of distance tolerance  | I: distance_tolerance, tf_frame |
+| IsDetected      | Condition    | Check if an entity is detected and return the...      | O: frames                      |
+| IsPointing      | Condition    | Check if the robot is pointing to an entity return... | O: tf_target                   |
+| IsEntityMoving  | Condition    | Detects if an entity is moving                        | I: distance_tolerance          |
+| IsSeatable      | Condition    | Checks if there is enough space to sit a person...    | O: frame                       |
+| LookAround      | Condition    | The robot looks around his head                       | None                           |
+| FindEmptyPlace  | Condition    | Finds an empty place in an entity and returns the...  | I: where, position             |
+| FindCorrectPlace| Action       | Determine a position of the object                    | I: tf_frame, entity<br>O: frame_to_put |
+| StoreDetection  | Action       | Store the detection (picture) and relates to an id    | I: entity, id                  |
+
 ## Taxonomy of Behavior Nodes and Subsystems associated
 | Name               | Category         | Subsystem    |
 |:------------------:|:----------------:|:------------:|
@@ -156,3 +185,32 @@
 | FindEmptyPlace     | Perception       | Perception   |
 | FindCorrectPlace   | Perception       | Perception   |
 | StoreDetection     | Perception       | Perception   |
+
+## Nodes used in the different tasks
+| Name              | CarryMyLuggage | Receptionist | ServeBreakfast | StoreGroceries |
+|:-----------------:|:--------------:|:------------:|:--------------:|:--------------:|
+| PickObject        | No             | No           | Yes            | Yes            |
+| ReleaseObject     | No             | No           | Yes            | Yes            |
+| PlaceObject       | No             | No           | Yes            | Yes            |
+| PourObjectToObject2| No             | No           | Yes            | No             |
+| MoveArmTo         | No             | Yes          | No             | Yes            |
+| SetWayPoints      | No             | Yes          | Yes            | Yes            |
+| InitReceptionist  | No             | Yes          | No             | No             |
+| InitBreakfast     | No             | No           | Yes            | No             |
+| InitGroceries     | No             | No           | No             | Yes            |
+| Speak             | Yes            | Yes          | No             | No             |
+| DialogConfirmation| Yes            | Yes          | No             | No             |
+| AskForSomething   | No             | Yes          | No             | No             |
+| MoveArmToPredefined | Yes          | Yes          | No             | Yes            |
+| GoBack            | Yes            | No           | Yes            | No             |
+| Spin              | No             | Yes          | Yes            | No             |
+| LookAt            | Yes            | Yes          | Yes            | Yes            |
+| MoveTo            | Yes            | Yes          | Yes            | Yes            |
+| IsDetected        | Yes            | Yes          | Yes            | Yes            |
+| IsPointing        | Yes            | No           | No             | No             |
+| IsEntityMoving    | Yes            | No           | No             | No             |
+| IsSeatable        | No             | Yes          | No             | No             |
+| LookAround        | No             | Yes          | Yes            | Yes            |
+| FindEmptyPlace    | No             | No           | Yes            | No             |
+| FindCorrectPlace  | No             | No           | No             | Yes            |
+| StoreDetection    | No             | Yes          | No             | No             |
