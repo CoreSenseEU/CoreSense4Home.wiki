@@ -130,7 +130,7 @@
 
 ## Taxonomy of Behavior Nodes and Subsystems associated
 | Name               | Category         | Subsystem    |
-|--------------------|------------------|--------------|
+|:------------------:|:----------------:|:------------:|
 | PickObject         | Arm - Grasping   | Manipulation |
 | ReleaseObject      | Arm - Grasping   | Manipulation |
 | PlaceObject        | Arm - Manipulation | Manipulation |
