@@ -127,3 +127,32 @@
 | LookAt(shelf) | Shelf is detected again and confirmed | Robot looking at the shelf  |
 | DetermineObjectPosition(nearest) | Robot looking at the shelf | Place found  |
 | PlaceObject(to_place) | Place found | Nearest is in the shelf  | 
+
+## Taxonomy of Behavior Nodes and Subsystems associated
+| Name               | Category         | Subsystem    |
+|--------------------|------------------|--------------|
+| PickObject         | Arm - Grasping   | Manipulation |
+| ReleaseObject      | Arm - Grasping   | Manipulation |
+| PlaceObject        | Arm - Manipulation | Manipulation |
+| PourObjectToObject2| Arm - Manipulation | Manipulation |
+| MoveArmTo          | Arm - Poses      | Manipulation |
+| SetWayPoints       | Configuration    | Navigation   |
+| InitReceptionist   | Configuration    | Navigation   |
+| InitBreakfast      | Configuration    | Navigation   |
+| InitGroceries      | Configuration    | Navigation   |
+| Speak              | HRI - Dialogue   | HRI          |
+| DialogConfirmation | HRI - Dialogue   | HRI          |
+| AskForSomething    | HRI - Dialogue   | HRI          |
+| MoveArmToPredefined| Arm - Poses      | Manipulation |
+| GoBack             | Motion - Base    | Attention    |
+| Spin               | Motion - Base    | Attention    |
+| LookAt             | Motion - Head    | Attention    |
+| MoveTo             | Motion - Navigation | Navigation   |
+| IsDetected         | Perception       | Perception   |
+| IsPointing         | Perception       | Perception   |
+| IsEntityMoving     | Perception       | Perception   |
+| IsSeatable         | Perception       | Perception   |
+| LookAround         | Perception       | Perception   |
+| FindEmptyPlace     | Perception       | Perception   |
+| FindCorrectPlace   | Perception       | Perception   |
+| StoreDetection     | Perception       | Perception   |
