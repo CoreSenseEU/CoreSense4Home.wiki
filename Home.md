@@ -1,6 +1,6 @@
 ## Hardware upgrade options
 | Microphone| Speaker |
-| --- | --- | 
+|:---:|:---:| 
 |[hyperx quadcast s](https://row.hyperx.com/products/hyperx-quadcast-s-usb-microphone?variant=40910061043917 ) | [Bose soundlink mini II](https://www.amazon.es/Bose-SoundLink-Mini-II-Bluetooth/dp/B00XJB3R66) |
 |[ReSpeaker Mic Array v2.0](https://wiki.seeedstudio.com/ReSpeaker_Mic_Array_v2.0) | [yamaha VXS1MLB](https://es.yamaha.com/es/products/proaudio/speakers/vxs_mmodel/index.html) |
 |[Sennheiser MKE 400](https://www.amazon.es/Sennheiser-MKE-400-Micr%C3%B3fono-direccional/dp/B0015CM64U) | [Mark II speaker](https://mycroft.ai/shop/) |
@@ -11,7 +11,7 @@
 
 ## Nodes available from 2023
 | Node Name 2023 | Closest Node in 2024 |
-| --- | --- |
+|:---:|:---:| 
 | IsPointed | IsPointing |
 | LocateBag | IsPointing |
 | FollowPerson | Follow Subtree |
@@ -28,7 +28,7 @@
 ### Carry My luggage
 
 | Node Name          | Precondition | Effect |
-| --- | --- | --- |
+|:---:|:---:|:---:| 
 | IsDetected(person) | Person standing in front of the robot at the beginning of the test| Person detected |
 | IsDetected(2 bags) | Two bags at maximum must be in front of the robot| Bags detected |
 | IsPointing | Bags and a person detected | Correct bag position known  |
