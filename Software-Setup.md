@@ -2,14 +2,16 @@
 
 1. Create a dedicated workspace and clone this repo in it
 ```
-$ mkdir -p robocup24/src
-$ cd robocup24/src
-$ git clone https://github.com/CoreSenseEU/CoreSense4Home.git
+$ mkdir -p robocup24_ws/src
+$ cd robocup24_ws/src
+robocup24_ws/src $ git clone https://github.com/CoreSenseEU/CoreSense4Home.git
 ```
 
 2. Install external dependencies
 ```
-rosdep install --from-paths src --ignore-src -r -y
+robocup24_ws/src $ cd ..
+robocup24_ws $ vcs import --recursive < CoreSense4Home/robocup_bringup/thirdparty.repos
+robocup24_ws $ rosdep install --from-paths src --ignore-src -r -y
 ```
 
 3. Install Whisper
@@ -19,6 +21,6 @@ rosdep install --from-paths src --ignore-src -r -y
 
 4. Build
 ```
-colcon build --symlink-install
+robocup24_ws $ colcon build --symlink-install
 ```
 
