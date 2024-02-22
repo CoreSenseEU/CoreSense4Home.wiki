@@ -1,4 +1,3 @@
-## CoreSense4Home install
 
 1. Create a dedicated workspace and clone this repo in it
 ```
