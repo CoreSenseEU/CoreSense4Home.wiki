@@ -7,7 +7,7 @@ $ cd robocup24_ws/src
 robocup24_ws/src $ git clone https://github.com/CoreSenseEU/CoreSense4Home.git
 ```
 
-2. Install external dependencies
+2. Install internal dependencies
 ```
 robocup24_ws/src $ cd ..
 robocup24_ws $ vcs import --recursive < CoreSense4Home/robocup_bringup/thirdparty.repos
@@ -15,11 +15,15 @@ robocup24_ws $ rosdep install --from-paths src --ignore-src -r -y
 ```
 
 3. Install Whisper
-
     1. [Install CUDA](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#ubuntu)
     2. Follow instructions on [whisper_ros repo](https://github.com/mgonzs13/whisper_ros)
 
-4. Build
+4. Install external dependencies
+```
+robocup24_ws $ rosdep install --from-paths src --ignore-src -r -y
+```
+
+5. Build
 ```
 robocup24_ws $ colcon build --symlink-install
 ```
