@@ -1,5 +1,4 @@
-* [Hardware Setup](https://github.com/CoreSenseEU/CoreSense4Home/wiki/Hardware-Setup)
-* [Software Setup](https://github.com/CoreSenseEU/CoreSense4Home/wiki/Hardware-Setup)
+# Gentlebots RoboCup@Home Team Repo (CoreSense Testbed) 
+<img src="https://github.com/CoreSenseEU/CoreSense4Home/assets/3810011/e83f97fa-a54b-4d56-9eb3-21c9644721fc" width="200">
+<img src="https://github.com/CoreSenseEU/CoreSense4Home/assets/3810011/1e4501c8-9a37-4720-a3fb-3493daf618d9" width="200">
 
-* [Nodes available from 2023](https://github.com/CoreSenseEU/CoreSense4Home/wiki/Nodes-available-from-2023)
-* [Behavior Trees Description](https://github.com/CoreSenseEU/CoreSense4Home/wiki/Behavior-Trees-Description)
