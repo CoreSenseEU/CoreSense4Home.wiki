@@ -9,8 +9,8 @@ robocup24_ws/src $ git clone https://github.com/CoreSenseEU/CoreSense4Home.git
 2. Install internal dependencies
 
 ```
+robocup24_ws/src $ vcs import --recursive < CoreSense4Home/robocup_bringup/thirdparty.repos
 robocup24_ws/src $ cd ..
-robocup24_ws $ vcs import --recursive < CoreSense4Home/robocup_bringup/thirdparty.repos
 robocup24_ws $ rosdep install --from-paths src --ignore-src -r -y
 ```
 
@@ -24,16 +24,13 @@ robocup24_ws $ rosdep install --from-paths src --ignore-src -r -y
 5. Install [Perception System](https://github.com/jmguerreroh/perception_system)
 
 ```
-$ cd robocup24_ws/src
-robocup24_ws/src $ git clone https://github.com/jmguerreroh/perception_system.git
-robocup24_ws/src $ vcs import < perception_system/thirdparty.repos
-robocup24_ws/src $ pip3 install -r yolov8_ros/requirements.txt
-robocup24_ws/src $ cd ..
+robocup24_ws/src $ pip3 install -r ThirdParty/yolov8_ros/requirements.txt
 ```
 
 6. Install external dependencies
 
 ```
+robocup24_ws/src $ cd ..
 robocup24_ws $ rosdep install --from-paths src --ignore-src -r -y
 ```
 
