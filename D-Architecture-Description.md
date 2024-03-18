@@ -23,5 +23,5 @@ Main operation:
 Ros2cli:
 - ros2 set map <path> to modify the map you are using. Invoke the map change service.
 - ros2 set mode <mode> to modify the mode. Invokes the mode change service.
-- (unimplemented) ros2 set pose x and z roll pitch yaw to locate the robot. Post to /pose.
-- (unimplemented) ros2 save map <name> to save the map.
+- ros2 set pose <x> <y> <yaw> to locate the robot. Publish in /initialpose.
+- ros2 save map // ros2 save map <name> to save the map in the current location.
