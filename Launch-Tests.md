@@ -4,7 +4,7 @@
 
 See [Software setup](https://github.com/CoreSenseEU/CoreSense4Home/wiki/C-Software-Setup)
 
-### Launch current carry my luggage implementation
+## Launch current carry my luggage implementation
 
 First kill move_group node inside tiago robot. Then in separate terminals launch:
 
