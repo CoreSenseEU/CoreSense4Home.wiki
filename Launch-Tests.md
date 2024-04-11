@@ -2,13 +2,8 @@
 
 ## Installation
 
-See [Software setup](https://github.com/CoreSenseEU/CoreSense4Home/wiki/Software-Setup)
+See [Software setup](https://github.com/CoreSenseEU/CoreSense4Home/wiki/C-Software-Setup)
 
-## Usage 
-### Navigation
-```bash
-ros2 launch robocup_bringup navigation.launch.py
-```
 ### Launch current carry my luggage implementation
 
 First kill move_group node inside tiago robot. Then in separate terminals launch:
