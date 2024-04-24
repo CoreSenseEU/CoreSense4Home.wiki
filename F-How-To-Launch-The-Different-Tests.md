@@ -6,7 +6,11 @@ See [Software setup](https://github.com/CoreSenseEU/CoreSense4Home/wiki/C-Softwa
 
 ## Launch current carry my luggage implementation
 
-First kill move_group node inside tiago robot. Then in separate terminals launch:
+First kill move_group node inside tiago robot. 
+
+![image](https://github.com/CoreSenseEU/CoreSense4Home/assets/44479765/443b85cd-8abe-4187-867b-3423dc849507)
+
+Then in separate terminals launch:
 
 ```bash
 ros2 launch navigation_system navigation_system.launch.py rviz:=True
