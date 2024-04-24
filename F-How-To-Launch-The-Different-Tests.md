@@ -6,7 +6,7 @@ See [Software setup](https://github.com/CoreSenseEU/CoreSense4Home/wiki/C-Softwa
 
 ## Launch current carry my luggage implementation
 
-First kill move_group node inside tiago robot. 
+First kill move_group node inside [tiago robot](http://10.68.0.1/). 
 
 ![image](https://github.com/CoreSenseEU/CoreSense4Home/assets/44479765/443b85cd-8abe-4187-867b-3423dc849507)
 
