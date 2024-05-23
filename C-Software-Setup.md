@@ -40,6 +40,29 @@ robocup24_ws $ rosdep install --from-paths src --ignore-src -r -y
 robocup24_ws $ colcon build --symlink-install
 ```
 
+### How to launch carrry_my_luggage:
+
+```
+robocup24_ws $  ros2 launch robocup_bringup carry_my_luggage_dependencies.launch.py
+```
+
+```
+robocup24_ws $  ros2 launch robocup_bringup carry_my_luggage.launch.py 
+```
+
+### How to launch receptionist:
+
+```
+robocup24_ws $  ros2 launch robocup_bringup receptionist_dependencies.launch.py 
+```
+
+```
+robocup24_ws $  ros2 launch robocup_bringup receptionist.launch.py  
+```
+ 
+
+
+
 ### Dialog and YOLO versions
 
 audio-common==0.0.0  
